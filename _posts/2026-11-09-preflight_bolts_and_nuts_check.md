@@ -2,7 +2,7 @@
 layout: post
 title: "Preflight Bolts and Nuts Check"
 categories: [Fuselage, ~center_fuselage]
-tags: []
+tags: [phase_one]
 minutes: 120
 ---
 

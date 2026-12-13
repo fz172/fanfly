@@ -2,7 +2,7 @@
 layout: post
 title: "Pitot Static Check"
 categories: [Fuselage, ~center_fuselage]
-tags: [avionics, pitot_tube]
+tags: [avionics, pitot_tube, phase_one]
 minutes: 30
 ---
 
