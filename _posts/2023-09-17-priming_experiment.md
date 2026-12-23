@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Priming experiment"
-categories: [Misc]
+categories: [Painting]
 tags: []
 minutes: 120
 mermaid: true
